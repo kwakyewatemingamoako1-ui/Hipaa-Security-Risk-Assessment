@@ -21,20 +21,20 @@ access is reviewed every quarter with documented sign-off.
 ## 2. Roles
 - **Practice Manager:** approves access, owns this SOP, signs quarterly reviews.
 - **Clinical Lead:** approves clinical EHR roles.
-- **MSP IT Lead:** creates/changes/disables accounts; provides user reports.
-- **All staff:** use only their own account; report suspected misuse immediately.
+- **MSP IT Lead:** creates/changes/disables accounts, provides user reports.
+- **All staff:** use only their own account, report suspected misuse immediately.
 
 ## 3. Account rules
 1. Every user has a **unique ID** — shared logins are prohibited.
 2. **MFA is required** for EHR, Microsoft 365, VPN, and remote access.
 3. Access is **role-based**: Provider, RN/MA, Front Desk, Billing, Manager, IT Admin.
-4. Administrator access is limited to the Practice Manager and MSP IT Lead;
+4. Administrator access is limited to the Practice Manager and MSP IT Lead,
    break-glass EHR access triggers an alert and next-day review.
-5. Workstations auto-lock after 5 minutes; EHR auto-logoff after 10 minutes.
+5. Workstations auto-lock after 5 minutes, EHR auto-logoff after 10 minutes.
 
 ## 4. Joiner process (new staff)
 1. Practice Manager submits access request (name, role, start date, systems).
-2. MSP creates accounts with least-privilege role; MFA enrolled on day one.
+2. MSP creates accounts with least-privilege role, MFA enrolled on day one.
 3. New hire completes HIPAA/security training within 30 days.
 4. Evidence: access request + training record filed in `GRC Evidence`.
 
@@ -47,7 +47,7 @@ access is reviewed every quarter with documented sign-off.
 1. Manager notifies MSP **before or on the last working day**.
 2. MSP disables EHR, Microsoft 365, billing, VPN, and portal access **within
    24 hours** of departure (immediately for involuntary termination).
-3. Mailbox/OneDrive ownership transfers to the Practice Manager; devices and
+3. Mailbox/OneDrive ownership transfers to the Practice Manager, devices and
    keys are collected and logged.
 4. Evidence: signed leaver checklist + disabled-account confirmation.
 
@@ -56,7 +56,7 @@ access is reviewed every quarter with documented sign-off.
 2. Practice Manager and Clinical Lead verify each user: still employed, correct
    role, MFA enabled, no dormant accounts (90+ days unused = disable).
 3. Discrepancies are corrected within 5 business days.
-4. Reviewers sign and date the review; it is filed as audit evidence.
+4. Reviewers sign and date the review, it is filed as audit evidence.
 
 ## 8. Exceptions and enforcement
 Exceptions need written Practice Manager approval with an expiry date (max 30
