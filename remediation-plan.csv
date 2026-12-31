@@ -1,0 +1,13 @@
+Action ID,Risk ID,Action,Priority,Owner (Role),Milestone,Due Date,Status,Evidence of Completion,Escalation
+A-01,R-01,"Enforce MFA for all EHR, M365, VPN, MSP accounts; block legacy auth",Critical,MSP IT Lead,"Pilot with providers, then all 25 staff",2027-01-18,Open,Enrollment report 25/25; policy export,Clinic owners if <100% by due date
+A-02,R-03,Disable stale accounts; launch leaver checklist + quarterly access review,High,Practice Manager,Checklist approved; Q1 review scheduled,2027-01-18,Open,Disabled-account report; signed Q1 review,Clinic owners
+A-03,R-04,Replace shared front-desk login; 5-min auto-lock; privacy screens,High,Practice Manager,Unique accounts issued to 4 staff,2027-01-18,Open,Account list; policy screenshot; photo of screens,Practice Manager
+A-04,R-09,Encrypt + manage all 6 laptops; block local ePHI downloads,High,MSP IT Lead,BitLocker keys escrowed,2027-01-18,Open,Device compliance report 6/6,Clinic owners
+A-05,R-02,Backup restore test; document RTO/RPO; quarterly schedule,High,MSP IT Lead,Test EHR export + SharePoint restore,2027-02-17,Open,Signed restore-test log,Clinic owners
+A-06,R-05,Monthly automated patching + EDR on all endpoints,High,MSP IT Lead,RMM patch policy live,2027-02-17,Open,Patch report >=95%; EDR export,Practice Manager
+A-07,R-06,Secure-messaging workflow; DLP + external-email banner; staff training,High,Practice Manager,"DLP in warn mode 2 weeks, then enforce",2027-02-17,Open,DLP export; test email; attendance log,Clinic owners
+A-08,R-07,Vendor register; obtain billing + shredding BAAs; review SOC 2s,High,Practice Manager,Register complete for all ePHI vendors,2027-02-17,Open,Register + signed BAAs filed,Clinic owners
+A-09,R-10,Weekly EHR/M365 log review; break-glass and export alerts,High,Practice Manager,Alert rules tested,2027-02-17,Open,4 weekly sign-offs; alert test record,Clinic owners
+A-10,R-08,Lock records room; visitor sign-in/escort; key inventory,Medium,Office Administrator,Sign-in log at reception,2027-03-19,Open,Visitor log sample; signed key inventory,Practice Manager
+A-11,R-11,Update incident response plan; run tabletop; after-action report,High,Practice Manager,Tabletop scenario: ransomware + phishing,2027-03-19,Open,IR plan v2.0; after-action report,Clinic owners
+A-12,R-12,Locked shred bins; certificates filed; destroy old hard drives,Medium,Office Administrator,Drive inventory + destruction scheduled,2027-03-19,Open,Certificates of destruction; disposal log,Practice Manager

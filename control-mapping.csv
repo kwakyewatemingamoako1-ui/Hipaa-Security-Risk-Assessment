@@ -1,0 +1,17 @@
+Control ID,HIPAA Reference,Safeguard,Control at Northside Family Clinic (Fictional),Status,Evidence,Gap / Next Step,Owner (Role),Review Date
+C-01,164.308(a)(1),Security management process,Practice Manager named Security Official; this risk assessment completed Dec 2026,Partial,Appointment memo; this report,Risk analysis was 2 years overdue; schedule annual review,Practice Manager,2027-03-19
+C-02,164.308(a)(3),Workforce clearance / termination,Manager notifies MSP by email when staff leave,Partial,Sample leaver emails,No checklist or 24h SLA; 2 stale accounts found (R-03),Practice Manager,2027-01-18
+C-03,164.308(a)(4),Information access management,"Role-based EHR access (provider, MA, billing, front desk)",Partial,EHR role matrix,Shared front-desk login (R-04); no quarterly review,Clinical Lead,2027-01-18
+C-04,164.308(a)(5),Security awareness training,Annual HIPAA + phishing training for all 25 staff,Implemented,Attendance log; training slides,Add secure-email module (R-06); track completion to 100%,Practice Manager,2027-02-17
+C-05,164.308(a)(6),Security incident procedures,Draft IR plan (2019); MSP + insurer contacts,Partial,Draft plan; insurance policy,Update and tabletop-test plan (R-11),Practice Manager,2027-03-19
+C-06,164.308(a)(7),Contingency plan / backups,"Daily cloud backups of EHR exports, SharePoint, billing",Partial,Backup success reports,Restore never tested (R-02),MSP IT Lead,2027-02-17
+C-07,164.308(b)(1),Business associate contracts,"BAAs: EHR, Microsoft, backup vendor",Partial,Signed BAAs on file,Missing billing BAA; expired shredding BAA (R-07),Practice Manager,2027-02-17
+C-08,164.310(a)(1),Facility access controls,Locked office + alarm; locked network closet,Partial,Alarm contract; key list,Records room unlocked; no visitor log (R-08),Office Administrator,2027-03-19
+C-09,164.310(b),Workstation use / security,Front-desk PCs in reception; privacy screen on 1 of 3,Partial,Office walkthrough notes,Privacy screens + auto-lock on all (R-04),Office Administrator,2027-01-18
+C-10,164.310(d)(1),Device & media controls,Asset list of 22 workstations + 6 laptops,Partial,Asset inventory spreadsheet,Encryption unconfirmed on 2 laptops (R-09); disposal log missing (R-12),MSP IT Lead,2027-01-18
+C-11,164.312(a)(1),Access control / unique user ID,Unique EHR and M365 IDs for clinical/billing staff,Partial,EHR user list (fictional),Shared front-desk Windows login (R-04),MSP IT Lead,2027-01-18
+C-12,164.312(a)(2)(iii),Automatic logoff,EHR auto-logoff after 10 minutes,Implemented,EHR settings screenshot,Extend 5-min auto-lock to workstations,MSP IT Lead,2027-01-18
+C-13,164.312(a)(2)(iv),Encryption at rest,EHR/M365 vendor encryption; BitLocker on most laptops,Partial,Vendor SOC 2; device report,Confirm 6/6 laptops encrypted (R-09),MSP IT Lead,2027-01-18
+C-14,164.312(b),Audit controls,EHR audit trail + M365 unified audit log enabled,Partial,Log samples (fictional),No weekly review or alerts (R-10),Practice Manager,2027-02-17
+C-15,164.312(d),Person/entity authentication,Passwords; MFA for EHR administrators only,Not implemented,MFA settings export,Enforce MFA for all users (R-01),MSP IT Lead,2027-01-18
+C-16,164.312(e)(1),Transmission security,TLS for email/portal; VPN for MSP remote access,Partial,M365 TLS report,No DLP/secure-messaging rule for ePHI email (R-06),MSP IT Lead,2027-02-17
