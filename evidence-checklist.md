@@ -1,7 +1,9 @@
 # Audit Evidence Checklist — Northside Family Clinic (Fictional)
 
 > **Simulated environment — fictional training data only.**
-> Status key: ✅ Collected · 🟡 Partial / in progress · ⬜ To collect.
+> Status key: ✅ Collected ·
+> 🟡 Partial / in progress ·
+> ⬜ To collect.
 > Store evidence in a restricted SharePoint folder: `GRC Evidence / 2026 Risk Assessment`.
 
 ## Administrative safeguards (164.308)
