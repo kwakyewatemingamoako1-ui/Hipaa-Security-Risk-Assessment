@@ -12,7 +12,9 @@ coordinator, 1 office administrator, and 1 practice manager). The clinic uses a
 cloud EHR and Microsoft 365, supported by an outsourced IT provider (MSP).
 
 **Assessment period:** 1–30 December 2026 (fictional)
+
 **Assessor:** Kwakyewa Teming Amoako
+
 **Scope:** Cloud EHR, Microsoft 365 (Exchange, SharePoint, OneDrive, Teams),
 billing system, patient portal, workstations/laptops, network and Wi-Fi,
 printer/scanner/fax, backups, remote access, vendors, and the physical office.
