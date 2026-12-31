@@ -1,4 +1,4 @@
-# Project 1 — Mock HIPAA Security Risk Assessment
+# Project 1 — HIPAA Security Risk Assessment — Simulated Clinic
 
 > **Simulated environment — fictional training data only.**
 > Northside Family Clinic, its staff, systems, vendors, and findings are invented
