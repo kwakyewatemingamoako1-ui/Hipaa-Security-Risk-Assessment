@@ -48,14 +48,14 @@ printer/scanner/fax, backups, remote access, vendors, and the physical office.
 - **R-01 (Critical, 20):** MFA is enforced only for EHR administrators, not for
   all remote EHR or Microsoft 365 users — phishing could expose ePHI.
 - **R-02 (High, 15):** Daily backups run, but a restore has never been tested.
-- **R-03 (High, 16):** Two fictional former-staff accounts remained active;
+- **R-03 (High, 16):** Two fictional former-staff accounts remained active,
   there is no leaver checklist or quarterly access review.
 - **R-06 (High, 16):** Staff email ePHI externally with no encryption/DLP rule
   or misdirected-email safeguard.
 
 ## 30 / 60 / 90-day priorities
-- **30 days:** Enforce MFA everywhere; disable stale accounts; end shared logins.
-- **60 days:** Test backup restore; collect missing BAAs; start log review.
+- **30 days:** Enforce MFA everywhere, disable stale accounts, end shared logins.
+- **60 days:** Test backup restore, collect missing BAAs, start log review.
 - **90 days:** Approve policies, run an incident-response tabletop, re-assess.
 
 ## Skills demonstrated
